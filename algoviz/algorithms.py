@@ -3,7 +3,7 @@ import math
 def C(t,s,c): return {"time":t,"space":s,"comparison":c}
 def parse_edges(text):
     out=[]
-    for p in text.split(","):
+    for p in text.replace("\n", ",").split(","):
         if p.strip():
             a,b,w=p.split(); out.append((a,b,float(w)))
     return out
